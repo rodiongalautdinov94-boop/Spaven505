@@ -1,2 +1,0 @@
-# Spaven505
-Tradind
